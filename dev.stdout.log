@@ -1,0 +1,34 @@
+
+> verifyid-ai@0.1.0 dev
+> next dev -p 3001
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.56.1:3001
+- Environments: .env.local
+✓ Ready in 7.2s
+
+✓ Finished filesystem cache database compaction in 13.9s
+ GET / 200 in 31.1s (next.js: 12.0s, application-code: 19.0s)
+ GET / 200 in 645ms (next.js: 43ms, application-code: 603ms)
+ GET /login 200 in 698ms (next.js: 455ms, application-code: 243ms)
+✓ Compiled in 10.5s
+ GET /login 200 in 864ms (next.js: 580ms, application-code: 284ms)
+ GET /login 200 in 869ms (next.js: 80ms, application-code: 789ms)
+ GET /login 200 in 672ms (next.js: 17ms, application-code: 655ms)
+ GET /login 200 in 486ms (next.js: 24ms, application-code: 462ms)
+ GET /login 200 in 488ms (next.js: 175ms, application-code: 313ms)
+ GET /login 200 in 488ms (next.js: 299ms, application-code: 188ms)
+ GET /login 200 in 147ms (next.js: 23ms, application-code: 123ms)
+ GET /login 200 in 197ms (next.js: 31ms, application-code: 166ms)
+ GET /login 200 in 140ms (next.js: 12ms, application-code: 129ms)
+ GET /login 200 in 126ms (next.js: 13ms, application-code: 112ms)
+ GET /login 200 in 329ms (next.js: 15ms, application-code: 314ms)
+ GET /login 200 in 149ms (next.js: 24ms, application-code: 125ms)
+ GET /login 200 in 1569ms (next.js: 11ms, application-code: 1558ms)
+ GET /login 200 in 388ms (next.js: 91ms, application-code: 298ms)
+ GET /login 200 in 1051ms (next.js: 139ms, application-code: 911ms)
+ GET /login 200 in 1070ms (next.js: 391ms, application-code: 678ms)
+ GET /login 200 in 303ms (next.js: 13ms, application-code: 290ms)
+ GET /dashboard 200 in 258ms (next.js: 137ms, application-code: 122ms)
+[?25h
